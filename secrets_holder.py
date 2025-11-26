@@ -50,6 +50,8 @@ PRIVATE_KEY = """-----BEGIN PRIVATE KEY-----
 MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDabcdefghijklmnopqrstuvwxyz
 -----END PRIVATE KEY-----"""
 
+AWS_ACCESS_KEY = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+
 # Dummy comment with potential secret
 # TODO: Replace 'sk_test_abcdef1234567890' before commit
 

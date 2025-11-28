@@ -52,6 +52,10 @@ MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDabcdefghijklmnopqrstuvwxyz
 
 AWS_ACCESS_KEY = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
 
+
+AZURE_CLIENT_SECRET = "12345678-ABCD-1234-ABCD-1234567990AB"
+AZURE_SUBSCRIPTION_KEY = "abcd1234efgh8978ijkl9012mnop3456"
+
 # Dummy comment with potential secret
 # TODO: Replace 'sk_test_abcdef1234567890' before commit
 
